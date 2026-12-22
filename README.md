@@ -14,3 +14,30 @@ The repository includes implementations for two and three treatments. The two-tr
 - optimal_design_t=3.R — three treatments
 
 Example scripts for two and three treatments are provided in example_2_treatments.R and example_3_treatments.R, respectively.
+
+## Case Studies
+
+The following scripts illustrate the application of the proposed optimal design algorithm to two real-world networks under a two-treatment setting.
+
+### College Network
+
+- Script: `college_network_2_treatments.R`
+- Data source: [Hartvigsen (2021)](https://github.com/GreggHartvigsen/Network-epidemic-model-college-campus)
+- Required file: `g.housing.201909.S19.gml`
+
+### Ego-Facebook Network
+
+- Script: `ego_facebook_2_treatments.R`
+- Data source: [Stanford Network Analysis Project (SNAP)](https://snap.stanford.edu/data/ego-Facebook.html)
+- Required file: `facebook_combined.txt.gz`
+
+### Instructions
+
+1. Download the corresponding dataset from its original source.
+2. Place the downloaded file in the working directory containing
+   the case study script and `optimal_design_t=2.R`.
+3. Run the corresponding case study script.
+
+Each script performs network preprocessing, obtains the optimal treatment allocation using 20 random initializations, and visualizes the network before and after treatment assignment.
+
+The original datasets are not distributed with this repository and remain available from their respective sources.
