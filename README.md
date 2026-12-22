@@ -38,6 +38,6 @@ The following scripts illustrate the application of the proposed optimal design 
    the case study script and `optimal_design_t=2.R`.
 3. Run the corresponding case study script.
 
-Each script performs network preprocessing, obtains the optimal treatment allocation using 20 random initializations, and visualizes the network before and after treatment assignment.
+Each script performs network preprocessing, applies the proposed optimization algorithm using 20 random initializations, and visualizes the network before and after treatment assignment.
 
 The original datasets are not distributed with this repository and remain available from their respective sources.
