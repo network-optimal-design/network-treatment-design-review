@@ -43,5 +43,5 @@ Each script performs network preprocessing, applies the proposed optimization al
 The original datasets are not distributed with this repository and remain available from their respective sources. 
 
 
-## causal Effect Estimation
+## Causal Effect Estimation
 `Causal_estimation.R`script estimates the TTE, ATE, and AIE under the proposed treatment assignment. The example uses Erdős–Rényi networks. The code can be adapted to other network structures by changing the network generation step.
